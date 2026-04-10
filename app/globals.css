@@ -128,3 +128,21 @@
     @apply font-sans;
   }
 }
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-display), var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .glass-panel {
+    @apply border border-white/10 bg-white/[0.04] shadow-xl backdrop-blur-xl;
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 40px -12px rgba(34, 211, 238, 0.35);
+  }
+
+  .text-gradient-hero {
+    @apply bg-gradient-to-br from-white via-cyan-100 to-sky-300 bg-clip-text text-transparent;
+  }
+}

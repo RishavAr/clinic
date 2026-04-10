@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: oralscreen
+      POSTGRES_PASSWORD: oralscreen
+      POSTGRES_DB: oralscreen
+    ports:
+      - "5432:5432"
+    volumes:
+      - oralscreen_pg:/var/lib/postgresql/data
+
+volumes:
+  oralscreen_pg:

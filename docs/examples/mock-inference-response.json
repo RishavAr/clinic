@@ -1,0 +1,8 @@
+{
+  "predictionLabel": "normal",
+  "confidence": 0.87,
+  "explanation": "Tissues appear within expected visual range for a screening capture. Follow standard clinical protocols.",
+  "modelVersion": "oral-v0.3.1",
+  "qualityScore": 0.92,
+  "findings": ["Uniform lighting", "Full arch visible"]
+}
